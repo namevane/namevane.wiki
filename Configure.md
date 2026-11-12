@@ -24,6 +24,10 @@ The page shows this version and whether GitHub has a newer release. **Install up
 
 The window title is **Namevane by RumenX**. Short messages appear only after an action, such as adding or removing a name, or saving the list.
 
+## Lists
+
+**Lists** is a separate page. You add the address of a shared text file, turn each list on or off, and check for a new version. The check can also run while Namevane is running. A download is saved in the app. **Apply** on Addresses writes it into the hosts file on macOS. The warning on that page is part of using a list. See [Lists](Lists).
+
 ## Add a pin
 
 Type the website name and the address you were given.

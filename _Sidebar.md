@@ -5,6 +5,7 @@
 **Use**
 
 - [How to use](How-to-use)
+- [Lists](Lists)
 - [Configure](Configure)
 - [Examples](Examples)
 

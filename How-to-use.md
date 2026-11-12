@@ -25,7 +25,7 @@ Add, edit, and remove names, and turn each one on or off. A name points to an IP
 ## What it will not do
 
 - It will not change anyone else's computer.
-- It will not fetch a list of rules from the internet.
+- It will not download a list on its own. A list is fetched only from an address you add. See [Lists](Lists).
 - It will not install a local DNS server or a browser extension.
 - It will not keep an administrator service running after Apply or Turn all off.
 

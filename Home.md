@@ -1,14 +1,17 @@
 # Namevane
 
-Namevane pins a website name to an address on this computer. You add the name and the address, then apply the pin. This computer then opens that name at that address. The browser keeps the name in the address bar and still checks the certificate.
+Point a domain name to the address you choose.
 
-A pin affects this whole computer until you turn it off. Other computers are not affected.
+Only the computer running Namevane follows it. Other computers keep using the public record. The browser keeps the domain name in the address bar and still checks the certificate.
+
+The pin stays in effect until you turn it off.
 
 The source is [namevane/namevane](https://github.com/namevane/namevane). There is no stable release yet. A pre-release tag may be published before `v0.1.0`. The current build opens a window titled **Namevane by RumenX** and saves a list of custom addresses. A name points to an IPv4 address, an IPv6 address, or both. On macOS, **Apply** writes those addresses into the hosts file. Install guides below describe a finished release. Until the tag `v0.1.0` exists, use the build guide for your system.
 
 ## Use the app
 
 - [How to use](How-to-use)
+- [Lists](Lists)
 - [Configure](Configure)
 - [Examples](Examples)
 
